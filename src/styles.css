@@ -1,0 +1,78 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { background: #b2b2b2; }
+
+.hero {
+  --s: 1;
+  width: 100%;
+  height: calc(1024px * var(--s));
+  overflow: hidden;
+  position: relative;
+}
+/* Макет 1440×1024 у пікселях Figma, масштаб через --s */
+.stage {
+  position: absolute; left: 0; top: 0;
+  width: 1440px; height: 1024px;
+  transform: scale(var(--s)); transform-origin: top left;
+}
+.abs { position: absolute; }
+.stage img { display: block; pointer-events: none; }
+
+.notebook { left: -241px; top: -107px; width: 1921px; height: 1281px; object-fit: cover; }
+
+.paper { left: 227px; top: 158px; width: 538px; height: 202px; object-fit: cover; }
+.title { left: 338px; top: 197px; font: 400 96px/normal 'Italiana', serif; color: #000; white-space: nowrap; }
+.role {
+  left: 411px; top: 391px; transform: translate(-50%, -50%);
+  font: 400 48px/36px 'Birthstone', cursive; color: #000;
+  text-decoration: underline; text-decoration-thickness: 2%; white-space: nowrap;
+}
+
+.polaroid { left: 282px; top: 455px; width: 273px; height: 332px; transform: rotate(-7.23deg); }
+.polaroid-frame {
+  position: absolute; inset: 0; overflow: hidden; background: #fff;
+  box-shadow: 4px 4px 10px rgba(0,0,0,.25);
+}
+.polaroid-frame img {
+  position: absolute; width: 760px; height: auto; left: -245px; top: -125px; max-width: none;
+}
+.polaroid-photo {
+  position: absolute; left: 20px; top: 18px; width: 233px; height: 252px; object-fit: cover; object-position: top;
+}
+.polaroid figcaption {
+  position: absolute; left: 0; right: 0; bottom: 8px; text-align: center;
+  font: 400 36px/36px 'Birthstone', cursive; color: #000; transform: rotate(-0.2deg);
+}
+
+.btn {
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.1); border: 1px solid #fff; border-radius: 6px;
+  box-shadow: 4px 4px 4px rgba(0,0,0,.25);
+  font: 200 22px/36px 'Roboto', sans-serif; color: #000; text-decoration: none;
+  transition: background .2s, transform .2s;
+}
+.btn:hover { background: rgba(255,255,255,.45); transform: translateY(-2px); }
+.btn:focus-visible, .tape:focus-visible, .globe:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+.btn-about { left: 573px; top: 524px; width: 142px; height: 44px; }
+.btn-cv { left: 584px; top: 608px; width: 120px; height: 44px; }
+.btn-contact { left: 899px; top: 738px; width: 200px; height: 50px; }
+
+.doodle { left: 557px; top: 745px; width: 159px; height: 120px; transform: rotate(5.7deg); }
+
+.note { left: 774px; top: 118px; width: 470px; height: 375px; transform: rotate(3.73deg); filter: drop-shadow(10px 10px 4px rgba(0,0,0,.25)); }
+.note img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
+.note p {
+  position: absolute; left: 36px; right: 47px; top: 130px;
+  font: 300 28px/36px 'Inter', sans-serif; text-align: center; color: #000; text-wrap: balance;
+}
+
+.tape { left: 798px; top: 576px; width: 405px; height: 106px; text-decoration: none; display: block; }
+.tape img { position: absolute; box-shadow: 0 4px 4px rgba(0,0,0,.25); }
+.tape-a { left: 15px; top: 24px; width: 343px; height: 58px; transform: rotate(-9.12deg); }
+.tape-b { left: 2px; top: 20px; width: 400px; height: 67px; transform: rotate(5.6deg); }
+.tape span {
+  position: absolute; left: 0; right: 0; top: 28px; text-align: center;
+  font: 300 32px/36px 'Roboto', sans-serif; color: #fff;
+}
+
+.globe { left: 1369px; top: 43px; width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+.globe img { width: 100%; height: 100%; }
