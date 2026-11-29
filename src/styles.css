@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; }
-html, body { background: #b2b2b2; }
+html, body { background: #4c4c4c; }
 
 .hero {
   --s: 1;
@@ -7,6 +7,7 @@ html, body { background: #b2b2b2; }
   width: 100%;
   position: relative;
   overflow: hidden;
+  background-image: linear-gradient(180deg, #e5e5e5 2.9%, #b2b2b2 28.4%, #888 47.6%, #707070 66.3%, #5d5d5d 77.9%, #555 88.9%, #4c4c4c 100%);
 }
 .stage { position: absolute; left: 0; top: 0; transform-origin: top left; }
 .abs { position: absolute; }
@@ -48,17 +49,17 @@ html, body { background: #b2b2b2; }
 .desktop .notebook { left: -241px; top: -107px; width: 1921px; height: 1281px; object-fit: cover; }
 .desktop .paper { left: 227px; top: 158px; width: 538px; height: 202px; object-fit: cover; }
 .desktop .title { left: 338px; top: 197px; font-size: 96px; }
-.desktop .role { left: 411px; top: 391px; font-size: 48px; }
+.desktop .role { left: 429px; top: 756px; font-size: 48px; }
 
-.desktop .polaroid { left: 282px; top: 455px; width: 273px; height: 332px; transform: rotate(-7.23deg); }
+.desktop .polaroid { left: 282px; top: 365px; width: 273px; height: 332px; transform: rotate(-7.23deg); }
 .desktop .polaroid-photo { left: 20px; top: 18px; width: 233px; height: 252px; }
 .desktop .polaroid figcaption { bottom: 8px; font-size: 36px; }
 
 .desktop .btn { font-size: 22px; }
-.desktop .btn-about { left: 573px; top: 524px; width: 142px; height: 44px; }
-.desktop .btn-cv { left: 584px; top: 608px; width: 120px; height: 44px; }
+.desktop .btn-about { left: 573px; top: 434px; width: 142px; height: 44px; }
+.desktop .btn-cv { left: 584px; top: 518px; width: 120px; height: 44px; }
 .desktop .btn-contact { left: 899px; top: 738px; width: 200px; height: 50px; }
-.desktop .doodle { left: 557px; top: 745px; width: 159px; height: 120px; transform: rotate(5.7deg); }
+.desktop .doodle { left: 558px; top: 685px; width: 159px; height: 120px; transform: rotate(5.7deg); }
 
 .desktop .note { left: 774px; top: 118px; width: 470px; height: 375px; transform: rotate(3.73deg); }
 .desktop .note p { left: 36px; right: 47px; top: 130px; font-size: 28px; line-height: 36px; }
@@ -73,6 +74,7 @@ html, body { background: #b2b2b2; }
 
 /* ================= Мобільна (макет 390×844) ================= */
 @media (max-width: 767px) {
+  html, body { background: #e1e1e1; }
   .hero {
     height: calc(844px * var(--m));
     background-image: linear-gradient(180deg, #fff 0.8%, #eee 2.6%, #d4d4d4 5%, #c7c5c5 6.3%, #cecece 17.6%, #cacbcc 40.9%, #c3c3c5 49.5%, #b8b9ba 62%, #afb0b2 72.6%, #8c8c8c 88%, #e1e1e1 97.6%);
