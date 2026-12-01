@@ -47,8 +47,8 @@ export function Hero() {
         </div>
 
         <a className="abs tape" href="#work">
-          <img className="tape-a" src={`${A}/tape-a.png`} alt="" />
-          <img className="tape-b" src={`${A}/tape-b.png`} alt="" />
+          <i className="tape-a" />
+          <i className="tape-b" />
           <span>View my work</span>
         </a>
 
@@ -63,7 +63,7 @@ export function Hero() {
       <div className="stage mobile">
         <img className="abs notebook" src={`${A}/notebook-mobile.png`} alt="" />
 
-        <img className="abs paper" src={`${A}/paper-title.png`} alt="" />
+        <img className="abs paper" src={`${A}/paper-mobile.png`} alt="" />
         <h1 className="abs title">Portfolio</h1>
         <p className="abs role">UI/UX Designer</p>
 
@@ -77,15 +77,19 @@ export function Hero() {
         <a className="abs btn btn-cv" href="#cv">My CV</a>
 
         <a className="abs tape" href="#work">
-          <img className="tape-a" src={`${A}/tape-a.png`} alt="" />
-          <img className="tape-b" src={`${A}/tape-b.png`} alt="" />
+          <i className="tape-a" />
+          <i className="tape-b" />
           <span>View my work</span>
         </a>
 
         <div className="abs note">
-          <img src={`${A}/note.png`} alt="" />
+          <img src={`${A}/note-mobile.png`} alt="" />
           <p>Designing websites and interfaces for education projects, so learning feels clear and easy from the very first click</p>
         </div>
+
+        <button className="abs globe" aria-label="Change language" type="button">
+          <img src={`${A}/globe-mobile.svg`} alt="" />
+        </button>
       </div>
     </main>
   );

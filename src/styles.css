@@ -15,16 +15,18 @@ html, body { background: #4c4c4c; }
 
 .btn {
   display: flex; align-items: center; justify-content: center;
-  background: rgba(255,255,255,.1); border: 1px solid #fff; border-radius: 6px;
+  background: rgba(97,0,31,.1); border: 1px solid #fff; border-radius: 6px;
   box-shadow: 4px 4px 4px rgba(0,0,0,.25);
   font-family: 'Roboto', sans-serif; font-weight: 200; line-height: 36px; color: #000; text-decoration: none;
   transition: background .2s, transform .2s;
 }
-.btn:hover { background: rgba(255,255,255,.45); transform: translateY(-2px); }
+.btn:hover { background: rgba(97,0,31,.25); transform: translateY(-2px); }
 .btn:focus-visible, .tape:focus-visible, .globe:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
 
 .tape { display: block; text-decoration: none; }
-.tape img { position: absolute; box-shadow: 0 4px 4px rgba(0,0,0,.25); }
+.tape i { position: absolute; display: block; background: #61001f; }
+.tape-a { box-shadow: 0 4px 4px 4px rgba(0,0,0,.25); }
+.tape-b { box-shadow: 0 6px 4px 0 rgba(0,0,0,.25); }
 .tape span { position: absolute; left: 0; right: 0; text-align: center; font-family: 'Roboto', sans-serif; font-weight: 300; line-height: 36px; color: #fff; }
 
 .polaroid-frame { position: absolute; inset: 0; background: #fff; box-shadow: 4px 4px 10px rgba(0,0,0,.25); }
@@ -46,7 +48,7 @@ html, body { background: #4c4c4c; }
 .mobile { display: none; }
 
 .desktop { width: 1440px; height: 1024px; transform: scale(var(--s)); }
-.desktop .notebook { left: -241px; top: -107px; width: 1921px; height: 1281px; object-fit: cover; }
+.desktop .notebook { left: -240px; top: -107px; width: 1921px; height: 1281px; object-fit: cover; }
 .desktop .paper { left: 227px; top: 158px; width: 538px; height: 202px; object-fit: cover; }
 .desktop .title { left: 338px; top: 197px; font-size: 96px; }
 .desktop .role { left: 429px; top: 756px; font-size: 48px; }
@@ -64,10 +66,10 @@ html, body { background: #4c4c4c; }
 .desktop .note { left: 774px; top: 118px; width: 470px; height: 375px; transform: rotate(3.73deg); }
 .desktop .note p { left: 36px; right: 47px; top: 130px; font-size: 28px; line-height: 36px; }
 
-.desktop .tape { left: 798px; top: 576px; width: 405px; height: 106px; }
-.desktop .tape-a { left: 15px; top: 24px; width: 343px; height: 58px; transform: rotate(-9.12deg); }
-.desktop .tape-b { left: 2px; top: 20px; width: 400px; height: 67px; transform: rotate(5.6deg); }
-.desktop .tape span { top: 28px; font-size: 32px; }
+.desktop .tape { left: 834px; top: 598px; width: 358px; height: 96px; }
+.desktop .tape-a { left: 2.2px; top: 19.8px; width: 329px; height: 54.5px; transform: rotate(-6.99deg) skewX(.16deg); }
+.desktop .tape-b { left: 17.6px; top: 23.9px; width: 338.3px; height: 50.2px; transform: rotate(7.08deg) skewX(-.14deg); }
+.desktop .tape span { left: 89px; right: auto; width: 198px; top: 23.2px; font-size: 32px; }
 
 .desktop .globe { left: 1369px; top: 43px; width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
 .desktop .globe img { width: 100%; height: 100%; }
@@ -95,10 +97,12 @@ html, body { background: #4c4c4c; }
   .mobile .btn-about { top: 328px; }
   .mobile .btn-cv { top: 382px; }
 
-  .mobile .tape { left: 47px; top: 486px; width: 296px; height: 77px; }
-  .mobile .tape-a { left: 24px; top: 20px; width: 250px; height: 42px; transform: rotate(-9.12deg); }
-  .mobile .tape-b { left: 2px; top: 14px; width: 292px; height: 49px; transform: rotate(5.6deg); }
-  .mobile .tape span { top: 16px; font-size: 22px; }
+  .mobile .tape { left: 56px; top: 490px; width: 280px; height: 75px; }
+  .mobile .tape-a { left: 1.7px; top: 15.5px; width: 257.5px; height: 42.6px; transform: rotate(-6.99deg) skewX(.16deg); }
+  .mobile .tape-b { left: 13.8px; top: 18.7px; width: 264.8px; height: 39.3px; transform: rotate(7.08deg) skewX(-.14deg); }
+  .mobile .tape span { left: 47px; right: auto; width: 200px; top: 14.2px; font-size: 24px; }
+  .mobile .globe { left: 356px; top: 143px; width: 22px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .mobile .globe img { width: 100%; height: 100%; }
 
   .mobile .note { left: 90px; top: 578px; width: 210px; height: 179px; transform: rotate(3.93deg); }
   .mobile .note p { left: 22px; right: 22px; top: 53px; font-size: 12px; line-height: 22px; }
